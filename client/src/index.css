@@ -4,10 +4,10 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -32,85 +32,53 @@
   --color-chart-3: var(--chart-3);
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
 }
 
 :root {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-600);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --radius: 0.65rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.235 0.015 65);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.235 0.015 65);
+  --primary: oklch(0.35 0.08 140); /* Deep Grass Green */
+  --primary-foreground: oklch(0.98 0.01 115); /* Soft Cream */
+  --radius: 0px; /* Neo-Brutalist sharp corners */
+  --background: oklch(0.98 0.01 80); /* Warm Cream Ivory */
+  --foreground: oklch(0.12 0.01 250); /* Near Black */
+  --card: oklch(1 0 0); /* Pure White */
+  --card-foreground: oklch(0.12 0.01 250);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.235 0.015 65);
-  --secondary: oklch(0.98 0.001 286.375);
-  --secondary-foreground: oklch(0.4 0.015 65);
-  --muted: oklch(0.967 0.001 286.375);
-  --muted-foreground: oklch(0.552 0.016 285.938);
-  --accent: oklch(0.967 0.001 286.375);
-  --accent-foreground: oklch(0.141 0.005 285.823);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.92 0.004 286.32);
-  --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.623 0.214 259.815);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.235 0.015 65);
-  --sidebar-accent: oklch(0.967 0.001 286.375);
-  --sidebar-accent-foreground: oklch(0.141 0.005 285.823);
-  --sidebar-border: oklch(0.92 0.004 286.32);
-  --sidebar-ring: oklch(0.623 0.214 259.815);
+  --popover-foreground: oklch(0.12 0.01 250);
+  --secondary: oklch(0.88 0.21 115); /* Tennis Yellow-Green */
+  --secondary-foreground: oklch(0.12 0.01 250);
+  --muted: oklch(0.94 0.01 80);
+  --muted-foreground: oklch(0.4 0.01 250);
+  --accent: oklch(0.88 0.21 115); /* Tennis Yellow-Green */
+  --accent-foreground: oklch(0.12 0.01 250);
+  --destructive: oklch(0.55 0.18 45); /* Clay Court Orange */
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.12 0.01 250); /* Thick Black Borders */
+  --input: oklch(0.12 0.01 250);
+  --ring: oklch(0.35 0.08 140);
 }
 
 .dark {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-500);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.85 0.005 65);
-  --card: oklch(0.21 0.006 285.885);
-  --card-foreground: oklch(0.85 0.005 65);
-  --popover: oklch(0.21 0.006 285.885);
-  --popover-foreground: oklch(0.85 0.005 65);
-  --secondary: oklch(0.24 0.006 286.033);
-  --secondary-foreground: oklch(0.7 0.005 65);
-  --muted: oklch(0.274 0.006 286.033);
-  --muted-foreground: oklch(0.705 0.015 286.067);
-  --accent: oklch(0.274 0.006 286.033);
-  --accent-foreground:  oklch(0.92 0.005 65);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.488 0.243 264.376);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --sidebar: oklch(0.21 0.006 285.885);
-  --sidebar-foreground: oklch(0.85 0.005 65);
-  --sidebar-accent: oklch(0.274 0.006 286.033);
-  --sidebar-accent-foreground:  oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.488 0.243 264.376);
+  --primary: oklch(0.88 0.21 115); /* Tennis Yellow-Green */
+  --primary-foreground: oklch(0.12 0.01 250);
+  --background: oklch(0.12 0.01 250); /* Near Black */
+  --foreground: oklch(0.98 0.01 80); /* Warm Cream Ivory */
+  --card: oklch(0.18 0.01 250); /* Dark Grey Card */
+  --card-foreground: oklch(0.98 0.01 80);
+  --popover: oklch(0.18 0.01 250);
+  --popover-foreground: oklch(0.98 0.01 80);
+  --secondary: oklch(0.35 0.08 140); /* Deep Grass Green */
+  --secondary-foreground: oklch(0.98 0.01 80);
+  --muted: oklch(0.22 0.01 250);
+  --muted-foreground: oklch(0.7 0.01 80);
+  --accent: oklch(0.88 0.21 115);
+  --accent-foreground: oklch(0.12 0.01 250);
+  --destructive: oklch(0.55 0.18 45);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.98 0.01 80); /* Thick Cream Borders in Dark Mode */
+  --input: oklch(0.98 0.01 80);
+  --ring: oklch(0.88 0.21 115);
 }
 
 @layer base {
@@ -174,4 +142,40 @@
       max-width: 1280px; /* Standard content width */
     }
   }
+}
+
+
+/* Custom Neo-Brutalist styles */
+.neo-border {
+  border: 4px solid var(--border);
+}
+
+.neo-border-sm {
+  border: 2px solid var(--border);
+}
+
+.neo-shadow {
+  box-shadow: 4px 4px 0px 0px var(--border);
+}
+
+.neo-shadow-lg {
+  box-shadow: 8px 8px 0px 0px var(--border);
+}
+
+.neo-shadow-sm {
+  box-shadow: 2px 2px 0px 0px var(--border);
+}
+
+.neo-btn-press {
+  transition: all 150ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.neo-btn-press:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px var(--border);
+}
+
+.neo-btn-press:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px 0px var(--border);
 }
